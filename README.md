@@ -45,7 +45,7 @@ Takım çalışmasına yatkınım; ekip arkadaşlarımla açık iletişim kurara
 - **TÜBİTAK BİGG Sinerji Programı** (DEPARK): DecisionRoute ile 2. aşamadayım, süreç devam ediyor
 - **Bambu Step Up** (DEPARK): DecisionRoute girişimiyle katıldım
 - **COP31 Gençlik İklim İdeathonu**: tarım ve gıda güvenliği projesi
-- **İzmir Ticaret Tarihi Müzesi İdeathonu**: müze AR deneyimi
+- **İzmir Ticaret Tarihi Müzesi İdeathonu** (Aralık 2026): 3B portal ve AR müze projesiyle 🥉 **3.lük derecesi**
 - **Otomotivin Geleceği Tasarım Yarışması**: FlexFleet, endüstriyel mobilite için kullandıkça öde iş modeli
 
 <br />
@@ -97,5 +97,5 @@ I'm a team player: I communicate openly with my teammates and keep us focused on
 - **TÜBİTAK BİGG Sinerji Program** (DEPARK): in stage 2 with DecisionRoute, ongoing
 - **Bambu Step Up** (DEPARK): joined with my startup DecisionRoute
 - **COP31 Youth Climate Ideathon**: a project on agriculture and food security
-- **İzmir Museum of Commerce History Ideathon**: a museum AR experience
+- **İzmir Museum of Commerce History Ideathon** (December 2026): 🥉 **3rd place** with a 3D portal and AR museum project
 - **Future of Automotive Design Competition**: FlexFleet, a pay-per-use business model for industrial mobility
