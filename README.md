@@ -1,3 +1,6 @@
+<p align="right">🇹🇷 <b>Türkçe</b> · 🇬🇧 <a href="#english">English</a></p>
+
+<a id="turkce"></a>
 <img src="assets/profil.jpg" alt="Melike Kemik" width="200" align="right" />
 
 ## Merhaba, ben Melike 👋
@@ -41,3 +44,52 @@ Projelerde gereksinimlerin toplanmasından teslimata kadar süreci planlıyor ve
 - **COP31 Gençlik İklim İdeathonu**: tarım ve gıda güvenliği projesi
 - **İzmir Ticaret Tarihi Müzesi İdeathonu**: müze AR deneyimi
 - **Otomotivin Geleceği Tasarım Yarışması**: FlexFleet, endüstriyel mobilite için kullandıkça öde iş modeli
+
+<br />
+
+---
+---
+
+<a id="english"></a>
+<p align="right">🇹🇷 <a href="#turkce">Türkçe</a> · 🇬🇧 <b>English</b></p>
+
+## Hi, I'm Melike 👋
+
+**I'm a Management Information Systems student (Dokuz Eylül University, 3rd year) working on business analysis, project management and AI automation.**
+
+I enjoy analyzing where a process gets stuck and building the software that fixes it. I use MySQL, Python and Power BI for data work. I build desktop and web applications with JavaScript, Node.js and Electron, and I automate workflows with n8n and AI agents.
+
+On projects, I plan and track the work from gathering requirements to delivery. I break the work down into tasks in **Jira**, manage it in sprints and review progress with the team regularly. I'm used to working with Agile methods. I'm a team player: I communicate openly with my teammates and keep us focused on a shared goal. I'm goal-oriented, and I care about delivering what I take on completely and on time.
+
+📍 İzmir, Türkiye · 💼 [LinkedIn](https://www.linkedin.com/in/melikekemik) · ✉️ melike.kmk1@gmail.com
+
+---
+
+### 🚀 Featured projects
+
+| Project | What it does | Tech |
+|---|---|---|
+| [**HakYapı Tedarik**](https://github.com/melike-kemik/hakyapi-tedarik) | Built by a team of four for a real fire protection systems company. It imports supplier price lists (Excel/CSV/PDF), converts them to TRY using the Central Bank exchange rate and finds the cheapest supplier. It also sends an email reminder when a fire extinguisher is due for replacement. | JavaScript · Node.js · Electron |
+| [**Airport Fleet Decision Engine**](https://github.com/melike-kemik/havalimani-filo-karar-motoru) | A REST API that assigns apron vehicles to flights using the Critical Path Method (CPM) and automatically sends low-battery vehicles to charging. | Python · FastAPI · PostgreSQL · Docker |
+| [**İzmir Museum of Commerce History AR**](https://github.com/melike-kemik/izmir-ticaret-muzesi-ar) | Our ideathon project: a museum experience with a 3D "teleportation portal" that takes visitors to historic inns and harbors, plus an app that shows artifacts in augmented reality on a phone. | JavaScript · Three.js · WebXR |
+| **DecisionRoute** · [decisionroute.com.tr](https://decisionroute.com.tr/) | A digital twin and decision support prototype for AGV fleets. It uses telemetry data to find where delays build up and compares scenarios by KPIs and cost. *(Startup project, code is private.)* | Python · Streamlit · SQLite |
+| **FindClient** | A client prospecting app for digital marketing agencies. It finds businesses, collects their contact details, sends personalized email campaigns and classifies the replies. *(Code is private.)* | Python · SQLite · JavaScript |
+
+---
+
+### 🛠️ Skills
+
+- **Data & analytics:** SQL · MySQL · PostgreSQL · Python · Power BI
+- **Software:** JavaScript · Node.js · Electron · FastAPI · HTML/CSS
+- **Automation & AI:** n8n · AI agent development · Prompt engineering
+- **Business analysis:** Systems analysis & design · Requirements analysis · Process analysis
+- **Project management:** Jira · Agile/Scrum · Sprint planning · Microsoft Project · Team coordination
+
+---
+
+### 🏆 Events
+
+- **Bambu Step Up** (DEPARK): joined with my startup DecisionRoute
+- **COP31 Youth Climate Ideathon**: a project on agriculture and food security
+- **İzmir Museum of Commerce History Ideathon**: a museum AR experience
+- **Future of Automotive Design Competition**: FlexFleet, a pay-per-use business model for industrial mobility
