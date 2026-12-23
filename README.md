@@ -24,7 +24,7 @@ Projelerde gereksinimlerin toplanmasından teslimata kadar süreci planlıyor ve
 | [**HakYapı Tedarik**](https://github.com/melike-kemik/hakyapi-tedarik) | Gerçek bir yangın söndürme sistemleri firması için 4 kişilik ekiple geliştirdik. Farklı tedarikçilerin fiyat listelerini (Excel/CSV/PDF) içe aktarıyor, TCMB kuruyla TL'ye çeviriyor ve en uygun tedarikçiyi buluyor. Yangın tüplerinin değişim tarihi yaklaşınca e-postayla hatırlatıyor. | JavaScript · Node.js · Electron |
 | [**Havaalanı Filo Karar Motoru**](https://github.com/melike-kemik/havalimani-filo-karar-motoru) | Apron araçlarını uçuşlara Kritik Yol Yöntemi (CPM) ile atayan ve şarjı azalan araçları otomatik olarak şarja yönlendiren bir REST API. | Python · FastAPI · PostgreSQL · Docker |
 | [**İzmir Ticaret Tarihi Müzesi AR**](https://github.com/melike-kemik/izmir-ticaret-muzesi-ar) | İdeathon projemiz. Ziyaretçiyi tarihi han ve limanlara götüren 3B "ışınlanma portalı" ile eserleri telefonda artırılmış gerçeklikle gösteren bir müze uygulaması. | JavaScript · Three.js · WebXR |
-| **DecisionRoute** · [decisionroute.com.tr](https://decisionroute.com.tr/) | AGV filoları için dijital ikiz ve karar destek prototipi. Telemetri verisinden gecikmelerin nerede biriktiğini buluyor ve senaryoları KPI ile maliyet üzerinden karşılaştırıyor. *(Girişim projesi, kodu gizli.)* | Python · Streamlit · SQLite |
+| **DecisionRoute** · [decisionroute.com.tr](https://decisionroute.com.tr/) | AGV filoları için dijital ikiz ve karar destek prototipi. Telemetri verisinden gecikmelerin nerede biriktiğini buluyor ve senaryoları KPI ile maliyet üzerinden karşılaştırıyor. 🚀 **TÜBİTAK BİGG Sinerji Programı'nda (DEPARK) 2. aşamada.** *(Girişim projesi, kodu gizli.)* | Python · Streamlit · SQLite |
 | **FindClient** | Dijital pazarlama ajansları için müşteri bulma uygulaması. İşletmeleri buluyor, iletişim bilgilerini topluyor, kişiselleştirilmiş e-posta kampanyaları gönderiyor ve gelen yanıtları sınıflandırıyor. *(Kodu gizli.)* | Python · SQLite · JavaScript |
 
 ---
@@ -40,6 +40,7 @@ Projelerde gereksinimlerin toplanmasından teslimata kadar süreci planlıyor ve
 ---
 
 ### 🏆 Etkinlikler
+- **TÜBİTAK BİGG Sinerji Programı** (DEPARK): DecisionRoute ile 2. aşamadayım, süreç devam ediyor
 - **Bambu Step Up** (DEPARK): DecisionRoute girişimiyle katıldım
 - **COP31 Gençlik İklim İdeathonu**: tarım ve gıda güvenliği projesi
 - **İzmir Ticaret Tarihi Müzesi İdeathonu**: müze AR deneyimi
@@ -72,7 +73,7 @@ On projects, I plan and track the work from gathering requirements to delivery. 
 | [**HakYapı Tedarik**](https://github.com/melike-kemik/hakyapi-tedarik) | Built by a team of four for a real fire protection systems company. It imports supplier price lists (Excel/CSV/PDF), converts them to TRY using the Central Bank exchange rate and finds the cheapest supplier. It also sends an email reminder when a fire extinguisher is due for replacement. | JavaScript · Node.js · Electron |
 | [**Airport Fleet Decision Engine**](https://github.com/melike-kemik/havalimani-filo-karar-motoru) | A REST API that assigns apron vehicles to flights using the Critical Path Method (CPM) and automatically sends low-battery vehicles to charging. | Python · FastAPI · PostgreSQL · Docker |
 | [**İzmir Museum of Commerce History AR**](https://github.com/melike-kemik/izmir-ticaret-muzesi-ar) | Our ideathon project: a museum experience with a 3D "teleportation portal" that takes visitors to historic inns and harbors, plus an app that shows artifacts in augmented reality on a phone. | JavaScript · Three.js · WebXR |
-| **DecisionRoute** · [decisionroute.com.tr](https://decisionroute.com.tr/) | A digital twin and decision support prototype for AGV fleets. It uses telemetry data to find where delays build up and compares scenarios by KPIs and cost. *(Startup project, code is private.)* | Python · Streamlit · SQLite |
+| **DecisionRoute** · [decisionroute.com.tr](https://decisionroute.com.tr/) | A digital twin and decision support prototype for AGV fleets. It uses telemetry data to find where delays build up and compares scenarios by KPIs and cost. 🚀 **In stage 2 of the TÜBİTAK BİGG Sinerji Program (DEPARK).** *(Startup project, code is private.)* | Python · Streamlit · SQLite |
 | **FindClient** | A client prospecting app for digital marketing agencies. It finds businesses, collects their contact details, sends personalized email campaigns and classifies the replies. *(Code is private.)* | Python · SQLite · JavaScript |
 
 ---
@@ -89,6 +90,7 @@ On projects, I plan and track the work from gathering requirements to delivery. 
 
 ### 🏆 Events
 
+- **TÜBİTAK BİGG Sinerji Program** (DEPARK): in stage 2 with DecisionRoute, ongoing
 - **Bambu Step Up** (DEPARK): joined with my startup DecisionRoute
 - **COP31 Youth Climate Ideathon**: a project on agriculture and food security
 - **İzmir Museum of Commerce History Ideathon**: a museum AR experience
