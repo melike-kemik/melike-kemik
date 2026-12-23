@@ -7,9 +7,11 @@
 
 **Yönetim Bilişim Sistemleri öğrencisiyim (Dokuz Eylül Üniversitesi, 3. sınıf). İş analizi, proje yönetimi ve AI otomasyonu üzerine çalışıyorum.**
 
-Bir sürecin nerede tıkandığını analiz edip bunu çözen yazılımı geliştirmeyi seviyorum. Verilerle çalışırken MySQL, Python ve Power BI kullanıyorum. Masaüstü ve web uygulamalarını JavaScript, Node.js ve Electron ile geliştiriyorum. Otomasyonda n8n ve AI ajanlarıyla çalışıyorum.
+Bir sürecin nerede tıkandığını analiz edip bunu çözen yazılımı geliştirmeyi seviyorum. Verilerle çalışırken MySQL, Python ve Power BI kullanıyorum. Masaüstü ve web uygulamalarını JavaScript, Node.js ve Electron ile geliştiriyorum. Otomasyonda n8n ve AI ajanlarıyla çalışıyorum. Şu anda AGV filoları için dijital ikiz tabanlı karar destek prototipimiz **DecisionRoute**'u geliştiriyorum; proje **TÜBİTAK BİGG Sinerji Programı**'nda 2. aşamada.
 
-Projelerde gereksinimlerin toplanmasından teslimata kadar süreci planlıyor ve takip ediyorum. İşleri **Jira** üzerinde görevlere bölüp sprintler halinde yönetiyorum, ilerlemeyi ekiple düzenli olarak gözden geçiriyorum. Çevik (Agile) yöntemlerle çalışmaya alışkınım. Takım çalışmasına yatkınım; ekip arkadaşlarımla açık iletişim kurarak ortak hedefe odaklanırım. Hedef odaklı çalışırım ve üstlendiğim işi zamanında, eksiksiz teslim etmeye önem veririm.
+Projelerde gereksinimlerin toplanmasından teslimata kadar süreci planlıyor ve takip ediyorum. İşleri **Jira** üzerinde görevlere bölüp sprintler halinde yönetiyorum, ilerlemeyi ekiple düzenli olarak gözden geçiriyorum. Çevik (Agile) yöntemlerle çalışmaya alışkınım. Çeşitli eğitim programları ve sertifikalarla yetkinliklerimi geliştirmeye devam ediyorum.
+
+Takım çalışmasına yatkınım; ekip arkadaşlarımla açık iletişim kurarak ortak hedefe odaklanırım. Hedef odaklı çalışırım ve üstlendiğim işi zamanında, eksiksiz teslim etmeye önem veririm.
 
 📍 İzmir · 💼 [LinkedIn](https://www.linkedin.com/in/melikekemik) · ✉️ melike.kmk1@gmail.com
 
@@ -58,9 +60,11 @@ Projelerde gereksinimlerin toplanmasından teslimata kadar süreci planlıyor ve
 
 **I'm a Management Information Systems student (Dokuz Eylül University, 3rd year) working on business analysis, project management and AI automation.**
 
-I enjoy analyzing where a process gets stuck and building the software that fixes it. I use MySQL, Python and Power BI for data work. I build desktop and web applications with JavaScript, Node.js and Electron, and I automate workflows with n8n and AI agents.
+I enjoy analyzing where a process gets stuck and building the software that fixes it. I use MySQL, Python and Power BI for data work. I build desktop and web applications with JavaScript, Node.js and Electron, and I automate workflows with n8n and AI agents. I'm currently building **DecisionRoute**, our digital-twin-based decision support prototype for AGV fleets; the project is in stage 2 of the **TÜBİTAK BİGG Sinerji Program**.
 
-On projects, I plan and track the work from gathering requirements to delivery. I break the work down into tasks in **Jira**, manage it in sprints and review progress with the team regularly. I'm used to working with Agile methods. I'm a team player: I communicate openly with my teammates and keep us focused on a shared goal. I'm goal-oriented, and I care about delivering what I take on completely and on time.
+On projects, I plan and track the work from gathering requirements to delivery. I break the work down into tasks in **Jira**, manage it in sprints and review progress with the team regularly. I'm used to working with Agile methods. I keep developing my skills through training programs and certifications.
+
+I'm a team player: I communicate openly with my teammates and keep us focused on a shared goal. I'm goal-oriented, and I care about delivering what I take on completely and on time.
 
 📍 İzmir, Türkiye · 💼 [LinkedIn](https://www.linkedin.com/in/melikekemik) · ✉️ melike.kmk1@gmail.com
 
